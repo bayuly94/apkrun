@@ -42,7 +42,3 @@ Launcher macOS ringan untuk menjalankan file `.apk` langsung dengan **dobel klik
   ```zsh
   android update
   ```
-
-## Screenshot
-
-![ApkRun Screenshot](Assets/screenshot.png)
