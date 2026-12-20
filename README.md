@@ -1,5 +1,9 @@
 # ApkRun
 
+<p align="center">
+  <img src="Assets/AppIcon.png" alt="ApkRun Logo" width="128" />
+</p>
+
 Launcher macOS ringan untuk menjalankan file `.apk` langsung dengan **dobel klik** dari Finder menggunakan Google **Android CLI** (`apksim`).
 
 ## Fitur
@@ -38,3 +42,7 @@ Launcher macOS ringan untuk menjalankan file `.apk` langsung dengan **dobel klik
   ```zsh
   android update
   ```
+
+## Screenshot
+
+![ApkRun Screenshot](Assets/screenshot.png)
